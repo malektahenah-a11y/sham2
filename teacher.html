@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة المعلم | منصّة شام</title>
+<meta name="description" content="طلاب المعلم وتسجيل الحصص.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="teacher">
+<header id="site-header"></header>
+<main>
+<div id="dash" hidden>
+<section class="page-head slim"><div class="wrap dash-head"><div><h1>لوحة المعلم</h1><p>أهلاً <span id="who"></span></p></div><button type="button" class="btn btn-line" id="logout">تسجيل الخروج</button></div></section>
+<div class="wrap section">
+<div class="tabs" role="tablist"><button type="button" role="tab" data-tab="tab-students" aria-selected="true">طلابي</button><button type="button" role="tab" data-tab="tab-record" aria-selected="false">تسجيل حصة</button><button type="button" role="tab" data-tab="tab-log" aria-selected="false">سجل الحصص</button><button type="button" role="tab" data-tab="tab-pass" aria-selected="false">كلمة المرور</button></div>
+
+<div id="tab-students"><div id="students" class="grid three"></div></div>
+<div id="tab-record" hidden><form class="panel narrow" id="session-form"><h2>تسجيل حصة</h2>
+  <label>الطالب<select name="studentId" id="student" required></select></label>
+  <label>التاريخ<input type="date" name="date" id="date" required></label>
+  <label>الحضور<select name="attendance" id="attendance"></select></label>
+  <label>المقطع أو الدرس<input name="lesson" maxlength="120" placeholder="مثال: سورة الملك، الآيات 1–10"></label>
+  <label>التقييم<select name="grade" id="grade"></select></label>
+  <label>الواجب (اختياري)<input name="homework" maxlength="200"></label>
+  <label>ملاحظات (اختياري)<textarea name="note" rows="3" maxlength="500"></textarea></label>
+  <button class="btn btn-gold" type="submit">حفظ الحصة</button></form></div>
+<div id="tab-log" hidden><div class="table-wrap"><table><thead><tr><th>التاريخ</th><th>الطالب</th><th>الحضور</th><th>الدرس</th><th>التقييم</th><th>الواجب</th><th>ملاحظات</th></tr></thead><tbody id="log"></tbody></table></div></div>
+<div id="tab-pass" hidden><form class="panel narrow" id="pass-form"><h2>تغيير كلمة المرور</h2>
+<label>الحالية<input name="current" type="password" required dir="ltr" autocomplete="current-password"></label>
+<label>الجديدة (8 أحرف على الأقل)<input name="password" type="password" required minlength="8" dir="ltr" autocomplete="new-password"></label>
+<button class="btn btn-olive" type="submit">حفظ</button></form></div>
+</div></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+<script src="js/teacher.js"></script>
+</body>
+</html>

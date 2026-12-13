@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إنشاء حساب المدير | منصّة شام</title>
+<meta name="description" content="إعداد حساب مدير المنصة لأول مرة.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<header id="site-header"></header>
+<main>
+<section class="auth wrap">
+  <form class="panel" id="register" hidden>
+    <h1>إنشاء حساب المدير</h1>
+    <p>يُنشأ مرة واحدة فقط. بعدها ينشئ المدير حسابات المعلمين والطلاب.</p>
+    <label>الاسم الكامل<input name="name" required maxlength="60" autocomplete="name"></label>
+    <label>اسم المستخدم (بالإنجليزية)<input name="username" required dir="ltr" pattern="[A-Za-z0-9._\-]{3,30}" autocomplete="username"></label>
+    <label>كلمة المرور (8 أحرف على الأقل)<input name="password" type="password" required minlength="8" dir="ltr" autocomplete="new-password"></label>
+    <label>تأكيد كلمة المرور<input name="confirm" type="password" required minlength="8" dir="ltr" autocomplete="new-password"></label>
+    <label id="code-field" hidden>رمز الإعداد (يظهر في نافذة تشغيل الخادم)<input name="code" dir="ltr"></label>
+    <button class="btn btn-olive" type="submit">إنشاء الحساب</button>
+  </form>
+  <div class="panel" id="closed" hidden><h1>حساب المدير موجود</h1><p>لا يمكن إنشاء حساب مدير آخر من هذه الصفحة.</p><a class="btn btn-olive" href="login.html#admin">دخول المدير</a></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

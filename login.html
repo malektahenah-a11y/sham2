@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول | منصّة شام</title>
+<meta name="description" content="دخول الإدارة والمعلمين والطلاب.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+<header id="site-header"></header>
+<main>
+<section class="auth wrap">
+  <form class="panel" id="login">
+    <img src="img/icon.webp" alt="" width="90" height="82">
+    <h1>تسجيل الدخول</h1>
+    <fieldset class="roles"><legend>أدخل بصفتك</legend>
+      <label><input type="radio" name="role" value="student" checked><span>طالب</span></label>
+      <label><input type="radio" name="role" value="teacher"><span>معلم</span></label>
+      <label><input type="radio" name="role" value="admin"><span>مدير</span></label>
+    </fieldset>
+    <label>اسم المستخدم<input name="username" required dir="ltr" autocomplete="username" autocapitalize="off"></label>
+    <label>كلمة المرور<input name="password" type="password" required dir="ltr" autocomplete="current-password"></label>
+    <button class="btn btn-olive" type="submit">دخول</button>
+    <p class="hint">حساب الطالب والمعلم تنشئه الإدارة.</p>
+    <p class="hint" id="first" hidden>أول مرة؟ <a href="register.html">أنشئ حساب المدير</a></p>
+  </form>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

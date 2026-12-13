@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل معنا | منصّة شام</title>
+<meta name="description" content="احجز حصتك التجريبية المجانية.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<header id="site-header"></header>
+<main>
+<section class="page-head"><div class="wrap"><h1>تواصل معنا</h1><p>حصة تجريبية مجانية، ونرد عليك على واتساب</p></div></section>
+<section class="wrap section split top">
+  <form class="panel" id="trial">
+    <h2>طلب حصة تجريبية</h2>
+    <label>الاسم<input name="name" required maxlength="60" autocomplete="name"></label>
+    <label>عمر الطالب<input name="age" type="number" min="3" max="99" required></label>
+    <label>البرنامج<select name="program" id="program"></select></label>
+    <label>ملاحظات (اختياري)<textarea name="note" rows="3" maxlength="300"></textarea></label>
+    <button class="btn btn-gold" type="submit">تجهيز رسالة واتساب</button>
+    <a class="btn btn-olive" id="send" target="_blank" rel="noopener" hidden>إرسال الرسالة على واتساب</a>
+  </form>
+  <div><h2>واتساب</h2><p class="lead num" dir="ltr">+962 799 865 676</p><p>اكتب بياناتك ثم أرسل الرسالة الجاهزة من تطبيق واتساب. لا يحفظ الموقع هذه البيانات.</p></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
